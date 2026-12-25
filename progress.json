@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-26T06:02:50.552Z",
+  "items": {
+    "problem:1": {
+      "kind": "problem",
+      "id": "1",
+      "title": "Matrix-Vector Dot Product",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1",
+      "path": "problems/0001-matrix-vector-dot-product",
+      "first_solved_at": "2026-12-25T15:34:55.471Z",
+      "last_pushed_at": "2026-12-25T15:34:55.471Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-12-25T15:37:12.489Z",
+      "last_pushed_at": "2026-12-25T15:37:12.489Z",
+      "language": "python",
+      "lines": 3
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-25T15:44:54.270Z",
+      "last_pushed_at": "2026-12-25T15:44:54.270Z",
+      "language": "python",
+      "lines": 5
+    }
+  }
+}
