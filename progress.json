@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:02:50.552Z",
+  "generated_at": "2026-12-26T06:02:53.533Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -37,6 +37,45 @@
       "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
       "first_solved_at": "2026-12-25T15:44:54.270Z",
       "last_pushed_at": "2026-12-25T15:44:54.270Z",
+      "language": "python",
+      "lines": 5
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-26T05:38:13.950Z",
+      "last_pushed_at": "2026-12-26T05:38:13.950Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-12-26T05:56:45.559Z",
+      "last_pushed_at": "2026-12-26T05:56:45.559Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-12-26T06:01:34.754Z",
+      "last_pushed_at": "2026-12-26T06:01:34.754Z",
       "language": "python",
       "lines": 5
     }
